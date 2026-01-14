@@ -21,3 +21,4 @@ Documentation
 Questions or feedback
 -------------
 - Feel free to ask and comment in the iDempiere [forum](https://groups.google.com/forum/#!forum/idempiere)
+- Copia de vcapppugi
